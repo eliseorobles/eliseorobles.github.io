@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eliseo Robles | Open-Source Projects and Engineering Work</title>
+<meta name="description" content="Open-source projects by Eliseo Robles, CTO of NurivaTech and builder of SportFX.ai markerless motion capture. Computer vision, AI agent tooling, and native Mac apps.">
+<link rel="canonical" href="https://eliseorobles.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Eliseo Robles | Open-Source Projects">
+<meta property="og:description" content="Computer vision, AI agent tooling, and native Mac apps from Eliseo Robles, CTO of NurivaTech.">
+<meta property="og:url" content="https://eliseorobles.github.io/">
+<link rel="me" href="https://eliseorobles.com/">
+<link rel="me" href="https://github.com/eliseorobles">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","url":"https://eliseorobles.github.io/","mainEntity":{"@type":"Person","@id":"https://eliseorobles.com/#person","name":"Eliseo Robles","alternateName":"Eli Robles","url":"https://eliseorobles.com/","jobTitle":"Chief Technology Officer","worksFor":{"@type":"Organization","name":"NurivaTech","url":"https://nurivatech.ai"},"founder":{"@type":"Organization","name":"Robles Consulting LLC","url":"https://roblesconsultingllc.com"},"alumniOf":{"@type":"CollegeOrUniversity","name":"The University of Texas at Dallas","url":"https://www.utdallas.edu"},"homeLocation":{"@type":"Place","name":"Dallas-Fort Worth, Texas"},"knowsAbout":["Computer vision","Markerless motion capture","Sports biomechanics","Machine learning","AI agents","Swift","Cloudflare Workers"],"sameAs":["https://github.com/eliseorobles","https://www.linkedin.com/in/eliseorobles","https://x.com/eliseobuilds","https://www.instagram.com/eliseo.builds/","https://medium.com/@eliseorobles","https://www.crunchbase.com/person/eliseo-r-8f4e","https://wellfound.com/u/eliseo-robles"]}}
+</script>
+<style>
+:root{--paper:#F3F5F2;--ink:#18222B;--muted:#56636E;--rule:#D3DAD5;--bone:#2B7A8C;--key:#D62F66}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--key);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--key);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(1.5rem,5vw,4rem) clamp(1.25rem,5vw,3rem)}
+.hero{display:grid;gap:2rem;align-items:end;padding-bottom:clamp(2rem,6vw,4.5rem);border-bottom:1px solid var(--rule)}
+@media (min-width:860px){.hero{grid-template-columns:1.25fr 1fr}}
+h1{font:800 clamp(4.2rem,13vw,9.5rem)/.84 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase;letter-spacing:-.005em;margin:0 0 1.5rem}
+.lede{font-size:1.25rem;line-height:1.5;max-width:34ch;margin:0}
+.sub{color:var(--muted);max-width:52ch;margin:1rem 0 0}
+figure{margin:0;justify-self:center;width:100%;max-width:360px}
+svg{display:block;width:100%;height:auto}
+figcaption{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;font-size:.875rem;color:var(--muted);margin-top:.5rem}
+button{font:500 .875rem "Schibsted Grotesk",sans-serif;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:999px;padding:.3rem .8rem;cursor:pointer;white-space:nowrap}
+button:hover{border-color:var(--ink)}
+section{padding:clamp(2rem,5vw,3.5rem) 0;border-bottom:1px solid var(--rule);display:grid;gap:.5rem 3rem}
+@media (min-width:860px){section{grid-template-columns:220px 1fr}}
+h2{font:700 2.25rem/1 "Big Shoulders Display",Impact,sans-serif;margin:0}
+.body{max-width:68ch}
+.body p{margin:0 0 1rem}
+ul{list-style:none;margin:0;padding:0}
+.rows li{padding:.9rem 0;border-top:1px solid var(--rule)}
+.rows li:first-child{border-top:0;padding-top:0}
+.name{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.name a{font-weight:600}
+.lang{font-size:.875rem;color:var(--muted)}
+.rows p{margin:.2rem 0 0;color:var(--muted)}
+.press li{padding:.35rem 0}
+footer{padding-top:2rem;color:var(--muted);font-size:.9375rem;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="hero">
+<div>
+<h1>Eliseo<br>Robles</h1>
+<p class="lede">Software engineer and CTO building markerless motion capture at <a href="https://nurivatech.ai">NurivaTech</a>.</p>
+<p class="sub">This is where Eliseo keeps his open-source work. His bio, consulting, and contact details are on <a href="https://eliseorobles.com/">Eliseo Robles' website</a>.</p>
+</div>
+<figure>
+<svg id="pose" viewBox="0 0 220 260" role="img" aria-labelledby="pose-t">
+<title id="pose-t">Pose keypoints of a baseball pitch, traced frame by frame</title>
+<line x1="20" y1="246" x2="200" y2="246" stroke="#B9C3BD" stroke-width="1"/>
+<g id="ticks" stroke="#B9C3BD" stroke-width="1"></g>
+<g id="ghosts" fill="none" stroke-linecap="round"></g>
+<g id="live" fill="none" stroke-linecap="round"></g>
+</svg>
+<figcaption><span>Keypoints per frame, the way <a href="https://sportfx.ai">SportFX.ai</a> reads a pitch from a phone camera.</span><button id="replay" type="button">Replay</button></figcaption>
+</figure>
+</header>
+
+<section>
+<h2>About</h2>
+<div class="body">
+<p>Eliseo Robles is a technology executive based in Dallas-Fort Worth, Texas. As CTO of NurivaTech he leads the team behind <a href="https://sportfx.ai">SportFX.ai</a>, which measures athletic movement from smartphone video and was validated against Qualisys marker-based capture at Wake Forest University.</p>
+<p>He also runs <a href="https://roblesconsultingllc.com">Robles Consulting LLC</a>, a fractional CTO practice for architecture reviews, technical due diligence, and AI strategy. He studied computer science at <a href="https://www.utdallas.edu">The University of Texas at Dallas</a>. Read the <a href="https://eliseorobles.com/about">full bio of Eliseo Robles</a>.</p>
+</div>
+</section>
+
+<section>
+<h2>Open source</h2>
+<ul class="rows body">
+<li><div class="name"><a href="https://github.com/eliseorobles/claude-research-guard">claude-research-guard</a><span class="lang">Python</span></div><p>Catches silent ML training sabotage, CLAUDE.md and memory drift, and broken eval gates when coding agents run research.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/ScanDeck">ScanDeck</a><span class="lang">Swift</span></div><p>Free Mac scanning software for trading cards. Batch duplex scans at 600 dpi with clean, consistent crops.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/brim">brim</a><span class="lang">Swift</span></div><p>A macOS menu bar app for Claude Code users: several accounts on one Mac, memory cleanup, a system monitor, and a port manager.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/BetterUI">BetterUI</a><span class="lang">JavaScript</span></div><p>Better UI design with ChatGPT Images 2.0.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/shouldiworkthere">shouldiworkthere</a><span class="lang">TypeScript</span></div><p>Privacy-first workplace evidence with blind-signed credentials and an open audit trail.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/OpenEcoBee">OpenEcoBee</a><span class="lang">TypeScript</span></div><p>A Cloudflare-hosted MCP server for ecobee thermostats that works without a developer API key.</p></li>
+<li><div class="name"><a href="https://github.com/eliseorobles/PigeonHole">PigeonHole</a><span class="lang">Swift</span></div><p>An open-source AI companion for GamePigeon.</p></li>
+</ul>
+</section>
+
+<section>
+<h2>Products</h2>
+<ul class="rows body">
+<li><div class="name"><a href="https://sportfx.ai">SportFX.ai</a></div><p>Smartphone motion capture and biomechanics for baseball, built at NurivaTech.</p></li>
+</ul>
+</section>
+
+<section>
+<h2>Press</h2>
+<ul class="press body">
+<li><a href="https://venturebeat.com/business/how-eliseo-robles-is-creating-accessible-motion-capture-technology/">How Eliseo Robles Is Creating Accessible Motion Capture Technology</a>, VentureBeat</li>
+<li><a href="https://www.sportsbusinessjournal.com/Articles/2026/03/23/nurivatech-launches-smartphone-training-app-with-8m-seed-advice-from-mlb-veterans-girardi-kipnis-calhoun/">NurivaTech launches smartphone training app with $8M seed</a>, Sports Business Journal</li>
+<li><a href="https://www.prnewswire.com/news-releases/pioneering-the-future-of-athletic-performance-nurivatech-ai-inc-unveils-sportfx-where-advanced-computer-vision-science-meets-human-motion-intelligence-302721574.html">NurivaTech AI Inc. unveils SportFX</a>, PR Newswire</li>
+<li><a href="https://voyagedallas.com/interview/meet-eliseo-robles-of-robles-consulting-llc/">Meet Eliseo Robles of Robles Consulting LLC</a>, VoyageDallas</li>
+</ul>
+</section>
+
+<footer>
+<a href="https://eliseorobles.com/">eliseorobles.com</a>
+<a href="https://github.com/eliseorobles">GitHub</a>
+<a href="https://www.linkedin.com/in/eliseorobles">LinkedIn</a>
+<a href="https://x.com/eliseobuilds">X</a>
+<a href="https://medium.com/@eliseorobles">Medium</a>
+<a href="https://roblesconsultingllc.com/book">Book a session</a>
+</footer>
+</main>
+<script>
+(function(){
+var F=[
+[[100,40],[100,62],[96,70],[92,98],[102,110],[106,70],[110,96],[104,110],[97,140],[96,190],[95,240],[104,140],[106,190],[108,240]],
+[[96,40],[96,62],[92,70],[86,96],[98,104],[102,70],[108,92],[100,104],[94,140],[95,190],[94,240],[100,140],[128,118],[116,160]],
+[[112,62],[108,82],[98,88],[74,80],[70,52],[118,88],[142,92],[156,104],[100,150],[78,192],[54,236],[110,150],[148,182],[162,236]],
+[[140,74],[132,92],[126,96],[146,72],[166,58],[138,100],[148,124],[136,138],[112,156],[92,196],[66,234],[122,156],[156,188],[164,238]]
+];
+var B=[[1,2],[2,3],[3,4],[1,5],[5,6],[6,7],[8,11],[8,9],[9,10],[11,12],[12,13],[2,8],[5,11]];
+var NS="http://www.w3.org/2000/svg",live=document.getElementById("live"),ghosts=document.getElementById("ghosts"),ticks=document.getElementById("ticks");
+for(var x=20;x<=200;x+=20){var t=document.createElementNS(NS,"line");t.setAttribute("x1",x);t.setAttribute("x2",x);t.setAttribute("y1",246);t.setAttribute("y2",x%60===20?252:249);ticks.appendChild(t);}
+function draw(g,p,ghost){
+g.textContent="";
+var neckMid=[(p[8][0]+p[11][0])/2,(p[8][1]+p[11][1])/2];
+var segs=B.map(function(b){return [p[b[0]],p[b[1]]];});
+segs.push([p[1],neckMid]);
+segs.forEach(function(s){var l=document.createElementNS(NS,"line");l.setAttribute("x1",s[0][0]);l.setAttribute("y1",s[0][1]);l.setAttribute("x2",s[1][0]);l.setAttribute("y2",s[1][1]);l.setAttribute("stroke",ghost?"#9FB4BA":"#2B7A8C");l.setAttribute("stroke-width",ghost?1:2.25);g.appendChild(l);});
+var h=document.createElementNS(NS,"circle");h.setAttribute("cx",p[0][0]);h.setAttribute("cy",p[0][1]);h.setAttribute("r",10);h.setAttribute("stroke",ghost?"#9FB4BA":"#2B7A8C");h.setAttribute("stroke-width",ghost?1:2.25);g.appendChild(h);
+if(!ghost){p.slice(1).forEach(function(q){var c=document.createElementNS(NS,"circle");c.setAttribute("cx",q[0]);c.setAttribute("cy",q[1]);c.setAttribute("r",3.2);c.setAttribute("fill","#D62F66");g.appendChild(c);});}
+}
+function stamp(i){var g=document.createElementNS(NS,"g");g.setAttribute("opacity",".55");ghosts.appendChild(g);draw(g,F[i],true);}
+var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function finish(){ghosts.textContent="";for(var i=0;i<F.length-1;i++)stamp(i);draw(live,F[F.length-1],false);}
+function play(){
+if(reduce){finish();return;}
+ghosts.textContent="";var seg=620,start=null,stamped=0;
+function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;}
+function step(ts){if(start===null)start=ts;var e=(ts-start)/seg,i=Math.floor(e);
+if(i>=F.length-1){draw(live,F[F.length-1],false);return;}
+while(stamped<=i){stamp(stamped);stamped++;}
+var k=ease(e-i),a=F[i],b=F[i+1];draw(live,a.map(function(q,j){return [q[0]+(b[j][0]-q[0])*k,q[1]+(b[j][1]-q[1])*k];}),false);requestAnimationFrame(step);}
+requestAnimationFrame(step);
+}
+document.getElementById("replay").addEventListener("click",play);
+play();
+})();
+</script>
+</body>
+</html>
